@@ -1,0 +1,15 @@
+# macOS metadata
+._*
+.DS_Store
+
+# compiled programs
+Lab Report 01/lexical_analyzer
+Lab Report 02/comment_check
+Lab Report 02/find_slash
+Lab Report 03/recognize_strings
+Lab Report 03/string_type
+*.o
+*.exe
+
+# Word lock files
+~$*

@@ -1,0 +1,12 @@
+/* sample program for the lexical analyser */
+int main()
+{
+    int   a = 10,  b = 20;     // two numbers
+	float average;
+    int total_marks_of_all_students_in_the_class = 0;
+    average = (a + b) / 2;
+
+    if (a <= b)
+        a++;
+    return 0;
+}
